@@ -637,7 +637,7 @@ export default function PwedNa() {
                   <div className="sc-glow1"/><div className="sc-glow2"/>
                   <div className="sc-car-bg"><Carabao size={100} color="white" opacity={0.07}/></div>
 
-                  <div className="sc-brand">✦ PWEDE NA? · pwedena.ph</div>
+                  <div className="sc-brand">✦ PWEDE NA? · pwedena.vercel.app</div>
                   <div className="sc-stickers">
                     <Sticker label="DISKARTE" bg={R}/>
                     <Sticker label={results.trigger?"KAYA MO ✦":"SIPAG LANG"} bg={B}/>
@@ -668,7 +668,7 @@ export default function PwedNa() {
                   </div>
                 </div>
               </div>
-              <div className="share-hint">Screenshot to share 📱 · pwedena.ph</div>
+              <div className="share-hint">Screenshot to share 📱 · pwedena.vercel.app</div>
 
               <button className="btn-ghost" onClick={() => setScreen(mode==="sabbatical"?1:2)}>← Adjust my plan</button>
               <button className="btn-ghost" onClick={reset}>↩ Start over</button>
